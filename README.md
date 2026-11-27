@@ -25,7 +25,7 @@ assets/js/popup.js    call-to-action popup (lazy-loaded)
 assets/images/        logo, og-image, button, spool, needle, weave
 assets/icons/         favicons, apple-touch, android and maskable icons
 404.html  robots.txt  sitemap.xml  site.webmanifest  llms.txt  humans.txt
-.well-known/security.txt  _headers  CNAME  .nojekyll  .github/workflows/pages.yml
+.well-known/security.txt  CNAME  .nojekyll  .github/workflows/pages.yml
 ```
 
 ## Call-to-action popup
