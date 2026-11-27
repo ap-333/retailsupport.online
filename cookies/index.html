@@ -11,6 +11,22 @@
     gtag('js', new Date());
   </script>
   <!-- End Google Tag Manager -->
+  <!-- Event snippet for CFW-RSO-NCS1 conversion page (fired by call-link clicks, see assets/js/main.js) -->
+  <script>
+  function gtag_report_conversion(url) {
+    var callback = function () {
+      if (typeof(url) != 'undefined') {
+        window.location = url;
+      }
+    };
+    gtag('event', 'conversion', {
+        'send_to': 'AW-18595990712/XEOyCKC55MAdELiZoaNF',
+        'value': 1.01,
+        'event_callback': callback
+    });
+    return false;
+  }
+  </script>
   <title>Cookie Settings | RetailSupport</title>
   <meta name="description" content="RetailSupport sets no cookies of its own. Learn what Google Tag Manager and our font and icon providers may store, and how to manage cookies." />
   <link rel="canonical" href="https://retailsupport.online/cookies/" />
@@ -56,7 +72,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" media="print" onload="this.media='all'" crossorigin="anonymous" />
   <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" /></noscript>
 
-  <link rel="stylesheet" href="../assets/css/style.css?v=14" />
+  <link rel="stylesheet" href="../assets/css/style.css?v=15" />
 
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"WebPage","name":"Cookie Settings","url":"https://retailsupport.online/cookies/","isPartOf":{"@id":"https://retailsupport.online/#website"},"publisher":{"@type":"Organization","name":"RetailSupport","telephone":"+1-888-882-5870","parentOrganization":{"@type":"Organization","name":"A.B. TEXTILES"}},"inLanguage":"en-US"}
@@ -142,7 +158,7 @@
         <ul>
           <li><strong>Google Fonts</strong> (fonts.googleapis.com / fonts.gstatic.com) for the Figtree and Fraunces typefaces;</li>
           <li><strong>Font Awesome</strong> via cdnjs (cdnjs.cloudflare.com) for icons;</li>
-          <li><strong>Google Tag Manager</strong> (www.googletagmanager.com, container GTM-NTTDN8LP) on every page, which can load measurement or advertising tags and receives standard request data such as your IP address and browser type;</li>
+          <li><strong>Google Tag Manager</strong> (www.googletagmanager.com, container GTM-NTTDN8LP) on every page, which can load measurement or advertising tags (including Google Ads call-conversion counting when a phone link is tapped) and receives standard request data such as your IP address and browser type;</li>
         </ul>
         <p>Those providers may receive standard request data (such as your IP address and browser type) under their own privacy policies when your browser fetches the files. They do not receive anything you type into our tools. Any tag added through Tag Manager will be reflected in this page.</p>
 
@@ -207,6 +223,6 @@
     </a>
   </div>
 
-  <script src="../assets/js/main.js?v=14" defer></script>
+  <script src="../assets/js/main.js?v=15" defer></script>
 </body>
 </html>

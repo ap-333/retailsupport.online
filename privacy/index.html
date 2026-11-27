@@ -11,6 +11,22 @@
     gtag('js', new Date());
   </script>
   <!-- End Google Tag Manager -->
+  <!-- Event snippet for CFW-RSO-NCS1 conversion page (fired by call-link clicks, see assets/js/main.js) -->
+  <script>
+  function gtag_report_conversion(url) {
+    var callback = function () {
+      if (typeof(url) != 'undefined') {
+        window.location = url;
+      }
+    };
+    gtag('event', 'conversion', {
+        'send_to': 'AW-18595990712/XEOyCKC55MAdELiZoaNF',
+        'value': 1.01,
+        'event_callback': callback
+    });
+    return false;
+  }
+  </script>
   <title>Privacy Policy | RetailSupport</title>
   <meta name="description" content="How RetailSupport handles your information: our free tools run in your browser, we collect only what is needed to help you, and we never sell your data." />
   <link rel="canonical" href="https://retailsupport.online/privacy/" />
@@ -56,7 +72,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" media="print" onload="this.media='all'" crossorigin="anonymous" />
   <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" /></noscript>
 
-  <link rel="stylesheet" href="../assets/css/style.css?v=14" />
+  <link rel="stylesheet" href="../assets/css/style.css?v=15" />
 
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"WebPage","name":"Privacy Policy","url":"https://retailsupport.online/privacy/","isPartOf":{"@id":"https://retailsupport.online/#website"},"publisher":{"@type":"Organization","name":"RetailSupport","telephone":"+1-888-882-5870","parentOrganization":{"@type":"Organization","name":"A.B. TEXTILES"}},"inLanguage":"en-US"}
@@ -142,7 +158,7 @@
         <ul>
           <li><strong>When you call us</strong> at <a href="tel:+18888825870">(888) 882-5870</a>: the order details you choose to share (such as order number, store name, tracking number, and what went wrong) so a specialist can help. We do not ask for full card numbers, bank logins, or store passwords, and you should never share them.</li>
           <li><strong>Basic technical data:</strong> standard web-server logs (such as pages requested and approximate device type) used only for security and reliability. This site has no accounts, no sign-ups, and no comment forms.</li>
-          <li><strong>Site measurement:</strong> this site loads Google Tag Manager, which may collect standard usage data (such as pages viewed, device and browser type, and approximate location from your IP address) and may set cookies. That data is processed by Google under its own privacy policy. Nothing you type into our free tools is sent to it. See our <a href="../cookies/">Cookie Settings</a>.</li>
+          <li><strong>Site measurement:</strong> this site loads Google Tag Manager, which may collect standard usage data (such as pages viewed, device and browser type, and approximate location from your IP address) and may set cookies. It also records when a phone link is tapped, so we can measure which pages lead to calls. That data is processed by Google under its own privacy policy. Nothing you type into our free tools is sent to it. See our <a href="../cookies/">Cookie Settings</a>.</li>
         </ul>
 
         <h2 id="tools">2. Free tools: nothing leaves your browser</h2>
@@ -232,6 +248,6 @@
     </a>
   </div>
 
-  <script src="../assets/js/main.js?v=14" defer></script>
+  <script src="../assets/js/main.js?v=15" defer></script>
 </body>
 </html>

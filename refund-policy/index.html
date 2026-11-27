@@ -11,6 +11,22 @@
     gtag('js', new Date());
   </script>
   <!-- End Google Tag Manager -->
+  <!-- Event snippet for CFW-RSO-NCS1 conversion page (fired by call-link clicks, see assets/js/main.js) -->
+  <script>
+  function gtag_report_conversion(url) {
+    var callback = function () {
+      if (typeof(url) != 'undefined') {
+        window.location = url;
+      }
+    };
+    gtag('event', 'conversion', {
+        'send_to': 'AW-18595990712/XEOyCKC55MAdELiZoaNF',
+        'value': 1.01,
+        'event_callback': callback
+    });
+    return false;
+  }
+  </script>
   <title>Refund Policy | RetailSupport</title>
   <meta name="description" content="Our refund policy: on-site tools are free, phone guidance has no surprise charges, and store refunds are decided by the store or bank, not by us." />
   <link rel="canonical" href="https://retailsupport.online/refund-policy/" />
@@ -56,7 +72,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" media="print" onload="this.media='all'" crossorigin="anonymous" />
   <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" /></noscript>
 
-  <link rel="stylesheet" href="../assets/css/style.css?v=14" />
+  <link rel="stylesheet" href="../assets/css/style.css?v=15" />
 
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"WebPage","name":"Refund Policy","url":"https://retailsupport.online/refund-policy/","isPartOf":{"@id":"https://retailsupport.online/#website"},"publisher":{"@type":"Organization","name":"RetailSupport","telephone":"+1-888-882-5870","parentOrganization":{"@type":"Organization","name":"A.B. TEXTILES"}},"inLanguage":"en-US"}
@@ -216,6 +232,6 @@
     </a>
   </div>
 
-  <script src="../assets/js/main.js?v=14" defer></script>
+  <script src="../assets/js/main.js?v=15" defer></script>
 </body>
 </html>

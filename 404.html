@@ -11,6 +11,22 @@
     gtag('js', new Date());
   </script>
   <!-- End Google Tag Manager -->
+  <!-- Event snippet for CFW-RSO-NCS1 conversion page (fired by call-link clicks, see assets/js/main.js) -->
+  <script>
+  function gtag_report_conversion(url) {
+    var callback = function () {
+      if (typeof(url) != 'undefined') {
+        window.location = url;
+      }
+    };
+    gtag('event', 'conversion', {
+        'send_to': 'AW-18595990712/XEOyCKC55MAdELiZoaNF',
+        'value': 1.01,
+        'event_callback': callback
+    });
+    return false;
+  }
+  </script>
   <title>Page Not Found | RetailSupport</title>
   <meta name="description" content="That page could not be found. Head back to RetailSupport or call (888) 882-5870 for help with an online order." />
   <meta name="robots" content="noindex,follow" />
@@ -21,7 +37,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Fraunces:ital,opsz,wght@0,9..144,700;0,9..144,800;1,9..144,700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/assets/css/style.css?v=14" />
+  <link rel="stylesheet" href="/assets/css/style.css?v=15" />
   <style>.nf{min-height:70vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:60px 20px}.nf h1{font-size:clamp(64px,14vw,140px);color:var(--madder);line-height:1}.nf h2{font-size:clamp(26px,4vw,38px);color:var(--indigo);margin:10px 0 12px}.nf p{color:var(--muted);max-width:520px;margin:0 auto 28px}.nf .cta-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}</style>
 </head>
 <body>

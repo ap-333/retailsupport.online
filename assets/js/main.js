@@ -1,3 +1,13 @@
+// Google Ads conversion: report every tap on a phone link (delegated, so the popup's link counts too).
+// The tel: navigation is left to the browser, so no URL is passed to the reporter.
+document.addEventListener('click', function (e) {
+  var a = e.target && e.target.closest ? e.target.closest('a[href^="tel:"]') : null;
+  if (!a) { return; }
+  try {
+    if (typeof window.gtag_report_conversion === 'function') { window.gtag_report_conversion(); }
+  } catch (err) { /* never block the call */ }
+});
+
 // Mobile nav toggle
 document.getElementById('hbgBtn')?.addEventListener('click', () => {
   document.getElementById('mobNav')?.classList.toggle('open');

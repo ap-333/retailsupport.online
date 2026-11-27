@@ -11,6 +11,22 @@
     gtag('js', new Date());
   </script>
   <!-- End Google Tag Manager -->
+  <!-- Event snippet for CFW-RSO-NCS1 conversion page (fired by call-link clicks, see assets/js/main.js) -->
+  <script>
+  function gtag_report_conversion(url) {
+    var callback = function () {
+      if (typeof(url) != 'undefined') {
+        window.location = url;
+      }
+    };
+    gtag('event', 'conversion', {
+        'send_to': 'AW-18595990712/XEOyCKC55MAdELiZoaNF',
+        'value': 1.01,
+        'event_callback': callback
+    });
+    return false;
+  }
+  </script>
   <title>Refund Date Calculator: When Will It Arrive? | RetailSupport</title>
   <meta name="description" content="Enter your refund date and method to see exactly when the money should land back. Card, bank, wallet, and gift card timelines. Free, no signup." />
   <link rel="canonical" href="https://retailsupport.online/refund-calculator/" />
@@ -56,7 +72,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" media="print" onload="this.media='all'" crossorigin="anonymous" />
   <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" /></noscript>
 
-  <link rel="stylesheet" href="../assets/css/style.css?v=14" />
+  <link rel="stylesheet" href="../assets/css/style.css?v=15" />
 
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"WebApplication","name":"RetailSupport Refund Calculator","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","url":"https://retailsupport.online/refund-calculator/","offers":{"@type":"Offer","price":"0"},"featureList":"Refund date estimates by payment method, business day counting"}
@@ -240,6 +256,6 @@
     </a>
   </div>
 
-  <script src="../assets/js/main.js?v=14" defer></script>
+  <script src="../assets/js/main.js?v=15" defer></script>
 </body>
 </html>
