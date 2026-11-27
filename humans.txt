@@ -1,0 +1,10 @@
+/* TEAM */
+Owner: A.B. TEXTILES
+Site: https://retailsupport.online/
+Phone: (888) 882-5870
+
+/* SITE */
+Last update: 2026/11/27
+Language: English (US)
+Standards: HTML5, CSS3, JSON-LD
+Components: Fraunces and Figtree (Google Fonts), Font Awesome Free

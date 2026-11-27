@@ -1,0 +1,15 @@
+# RetailSupport
+
+> Independent, US-based helpline and free self-help tools for online shopping problems: missing orders, refunds, returns, payments, accounts and deliveries from any store or marketplace. Operated by A.B. TEXTILES. Not affiliated with any retailer, marketplace, carrier or payment provider.
+
+Helpline: (888) 882-5870 (24/7, weekends and US holidays included)
+
+## Tools
+- [Refund Date Calculator](https://retailsupport.online/refund-calculator/): estimates when a refund should arrive, counting business days by payment method.
+- [Claim Letter Generator](https://retailsupport.online/claim-letter/): builds a firm, polite claim message for missing, late, damaged or mis-charged orders. Runs in the browser; nothing is stored.
+
+## Policies
+- [Refund Policy](https://retailsupport.online/refund-policy/)
+- [Privacy Policy](https://retailsupport.online/privacy/)
+- [Terms of Use](https://retailsupport.online/terms/)
+- [Cookie Settings](https://retailsupport.online/cookies/)
