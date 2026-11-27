@@ -44,4 +44,4 @@ No build step. Preview with `python3 -m http.server 8123`.
 
 - Never name any retailer or marketplace in copy.
 - Phone number appears in text and as `tel:+18888825870` links; search and replace to change.
-- No analytics or ad tags are installed.
+- Google Tag Manager (GTM-NTTDN8LP) is loaded on every page, including 404.html. Keep the Privacy and Cookie pages in sync with any tags added in the container.
